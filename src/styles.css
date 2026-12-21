@@ -887,6 +887,55 @@ h2 em {
   font-size: 10px;
   line-height: 1.7;
   margin-top: 18px;
+  margin-bottom: 12px;
+}
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 39px;
+  padding: 8px 11px;
+  border: 1px solid #e2bd6940;
+  border-radius: 999px;
+  color: #fffaf1;
+  font-size: 10px;
+  font-weight: 700;
+  transition:
+    transform 0.22s ease,
+    background 0.22s ease,
+    border-color 0.22s ease;
+}
+.social-link:hover {
+  transform: translateY(-3px);
+  border-color: #e2bd69;
+  background: #ffffff12;
+}
+.social-link:focus-visible {
+  outline: 2px solid #e2bd69;
+  outline-offset: 3px;
+}
+.social-link svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.social-facebook svg,
+.social-tiktok svg {
+  fill: currentColor;
+  stroke: none;
+}
+.social-instagram .icon-fill {
+  fill: currentColor;
+  stroke: none;
 }
 .contact-watermark {
   position: absolute;
